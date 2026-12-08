@@ -10,7 +10,7 @@ hbhytgyyy
 bbhbhu bjggjj
 y ah yeah yeah yeah ye
 \\\j  y
-gyrfii
+gyr
 h
 chanic Randomly Generated Plm
 kk
