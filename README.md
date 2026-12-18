@@ -2,7 +2,7 @@ hhhccgv  2D-platformer-game,
 ol a blue character that jumps on red p 
 hj
 atl    
-hhhji
+mmm
 jyy
 uresn: bhhhGravityk &amp
 hhhjhg
